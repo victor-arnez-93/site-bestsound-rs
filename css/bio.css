@@ -23,7 +23,7 @@ h2{font-size:25px;margin-bottom:18px}
 .feitos a{text-decoration:none;font-size:15.5px;line-height:1.35;color:#d3d6cf}
 .feitos img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;margin-bottom:10px}
 .feitos .deitada{grid-column:1/-1;margin-top:8px}.feitos .deitada img{aspect-ratio:16/11}
-.google{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;align-items:center;background:var(--lima);color:#131415;border-radius:20px;padding:22px 24px;margin-bottom:46px;font-weight:550}
+.google{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;align-items:center;color:#131415;border-radius:20px;padding:22px 24px;margin-bottom:46px;font-weight:550}
 .google b{font:800 66px/.9 var(--t);font-stretch:112%}
 .google .estrelas{display:flex;gap:3px;font-size:17px;margin-bottom:5px}
 .google blockquote{grid-column:1/-1;border-top:1px solid #1314153d;margin-top:12px;padding-top:15px;font:550 18px/1.42 var(--t)}
@@ -42,3 +42,9 @@ header{justify-items:start;text-align:left}.bio .status{padding-left:4px}.recess
 footer{position:relative}
 }
 @media(prefers-reduced-motion:reduce){.arcos path{animation:none;opacity:.3}}
+
+/* fundos da bio */
+body{background:#131415}
+.bio{isolation:isolate}
+.bio:before{content:"";position:absolute;inset:0;z-index:-1;background:url(../img/fundos/colmeia.svg);opacity:.5;-webkit-mask:linear-gradient(100deg,#0004,#000);mask:linear-gradient(100deg,#0004,#000)}
+.google.grade:before{border-radius:20px}

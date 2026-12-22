@@ -66,7 +66,7 @@ section{padding:clamp(76px,9vw,132px) var(--lado)}
 .s1{grid-column:span 7}.s1 figure{height:430px;flex:none}
 .s2{grid-column:span 5}.s2 figure{height:430px;flex:none}
 .s3{grid-column:span 5}.s3 figure{height:300px;flex:none}
-.s4{grid-column:span 7;background:var(--lima)!important;color:#131415}
+.s4{grid-column:span 7;background:linear-gradient(120deg,#b6dc50,#a0c936)!important;color:#131415}
 .s4 .tx{padding:30px 32px 18px;height:100%;display:flex;flex-direction:column}
 .s4 .tx p{color:#26300a}
 .s4 ul{list-style:none;padding:0;margin:22px 0 14px;display:grid;grid-template-columns:1fr 1fr;gap:0 30px;font-weight:550}
@@ -126,7 +126,7 @@ section{padding:clamp(76px,9vw,132px) var(--lado)}
 .aval cite{font-style:normal;color:var(--suave);font-size:15.5px}
 
 /* pedido */
-.pedido{background:var(--lima);color:#131415}
+.pedido{color:#131415}
 .pedido .dentro{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:36px 72px;align-items:start}
 .pedido p.j{margin-top:18px;color:#26300a}
 .ficha{background:var(--grafite);color:var(--texto);border-radius:24px;padding:clamp(22px,3vw,38px)}
@@ -187,3 +187,12 @@ body{font-size:16.5px}
 details p{padding-right:0}
 }
 @media(prefers-reduced-motion:reduce){.rola div,.dica{animation:none}}
+
+/* fundos da landing */
+.carbono{background:#131415 url(../img/fundos/carbono.svg)}
+.carbono:before{background:linear-gradient(180deg,#131415 0,#1314158f 26%,#13141570 65%,#131415),radial-gradient(60% 60% at 80% 40%,#fff1,#0000)}
+.ondas{background:linear-gradient(160deg,#1b1f20,#121314 60%)}
+.ondas:before{background:url(../img/fundos/ondas.svg) center/100% 100%;opacity:.34;-webkit-mask:linear-gradient(90deg,#000 0 25%,#0007 55%,#0005);mask:linear-gradient(90deg,#000 0 25%,#0007 55%,#0005)}
+.led{background:linear-gradient(#0b0c0db8,#0b0c0db8),#0b0c0d url(../img/fundos/carbono.svg)}
+.s4.grade:before{opacity:.32}
+@media(max-width:940px){.ondas:before{background-size:240% 640px;background-position:30% 0;background-repeat:no-repeat;opacity:.26;-webkit-mask:linear-gradient(#000,#0000 640px);mask:linear-gradient(#000,#0000 640px)}.metal:after{background-size:auto 760px;background-position:-40px 0}}

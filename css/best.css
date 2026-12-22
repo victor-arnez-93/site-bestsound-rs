@@ -57,3 +57,16 @@ footer nav a:hover{color:var(--lima)}
 .js .sobe{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
 .js .sobe.on{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .sobe{opacity:1;transform:none;transition:none}}
+
+/* fundos */
+.tx-f{position:relative;isolation:isolate}
+.tx-f:before,.tx-f:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none}
+.colmeia{background:radial-gradient(90% 70% at 85% 0,#23282a,#131415 70%)}
+.colmeia:before{background:url(../img/fundos/colmeia.svg);-webkit-mask:linear-gradient(115deg,#0000 22%,#000 100%);mask:linear-gradient(115deg,#0000 22%,#000 100%);opacity:.6}
+.metal{background:#dcddd8 url(../img/fundos/metal.webp)}
+.metal:before{background:linear-gradient(115deg,#fff0 20%,#ffffff8c 42%,#fff0 60%,#0000000f)}
+.metal:after{background:url(../img/fundos/arcos.svg) no-repeat left -60px center/auto 118%;opacity:.42}
+.grade{background:linear-gradient(120deg,#b6dc50,#a0c936)}
+.grade:before{background:url(../img/fundos/grade.svg);-webkit-mask:linear-gradient(300deg,#000,#0000 62%);mask:linear-gradient(300deg,#000,#0000 62%);opacity:.5}
+footer{position:relative;isolation:isolate}
+footer:before{content:"";position:absolute;inset:0;z-index:-1;background:url(../img/fundos/colmeia.svg);opacity:.42;-webkit-mask:radial-gradient(60% 120% at 50% 50%,#0000 35%,#000);mask:radial-gradient(60% 120% at 50% 50%,#0000 35%,#000)}
